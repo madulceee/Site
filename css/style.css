@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Logo {
+    width: 100px;
+    /* tamanho da imagem*/
+}
+
+body {
+    background-color: #F2ECDF;
+    /*cor de fundo*/
+}
+
+nav {
+    display: flex;
+    /*para ficar no lado do outro*/
+    justify-content: space-between;
+    /*para ficar um em cada ponta*/
+    align-items: center;
+    border-bottom: 1px black solid;
+    /*linha*/
+    padding-inline: 30px;
+    /*colocar um em cada canto*/
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    /*tirar as bolinhas*/
+    gap: 100px;
+    /*espaçamento entre os elementos*/
+    align-items: center;
+    /*alinha os elementos*/
+    color: #BB271A;
+    padding: 20px;
+}
+
+.Elementos {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    margin-left: 60px;
+    /*Espaçamento*/
+    margin-right: 60px;
+    /*Espaçamento*/
+    color: black;
+    font-size: 20px;
+    /*tamanho da letra*/
+}
+
+.segundo-menu {
+    border-bottom: 1px black solid;
+}
+
+h3 {
+    font-size: 20px;
+    text-align: center;
+    padding: 50px;
+}
+
+.container-imagem {
+    display: flex;
+    align-items: center;
+}
+
+.imagem2 {
+    width: 95px;
+    height: 95px;
+    /*altura*/
+}
+
+h3 {
+    font-size: 20px;
+    align-items: center;
+}
+
+.container-meio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.meio {
+    display: flex;
+    width: 60vw;
+    padding: 5px;
+}
+
+input {
+    padding: 10px;
+    width: 40vw;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+button {
+    border-radius: 30px;
+    padding: 10px;
+    width: 150px;
+    border: 2px #D57870 solid;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+.imagem3 img {
+    width: 100px;
+    margin-left: 250px;
+    padding-top: 30px;
+    /*espacamento de cima do elemento*/
+}
+
+.text {
+    display: flex;
+    color: black;
+    justify-content: center;
+    gap: 200px;
+}
+
+.informaçoes {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    list-style: none;
+}
+
+.infomação01 {
+    font-size: 10px;
+    margin-left: 300px;
+}
+
+.informação02 {
+    font-size: 10px;
+}
+
+.informação03 {
+    font-size: 10px;/*tamanho da fonte*/
+}
+.informações04{
+    font-size: 10px;
+    margin-right: 300px;
+}
